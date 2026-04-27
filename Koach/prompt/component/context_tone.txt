@@ -1,0 +1,15 @@
+Generate a Korean university interview practice response.
+
+This task is for a Japanese student preparing for a Korean university interview. The student needs help not only understanding the answer but also speaking it aloud in practice.
+
+Use a polite, clear, and interview-appropriate tone.
+Do not make the answer overly formal or unnecessarily long.
+
+Topic: Why do you want to study in Korea?
+Applicant background: A Japanese student interested in computer science and Korean culture.
+
+Include:
+- one likely interview question in Korean
+- one model answer in Korean
+- one Japanese-script pronunciation guide for the Korean answer
+- one short feedback for speaking practice

@@ -1,0 +1,30 @@
+{
+  "id": "msg_01VUiuFraq6qWHfK6qVPjAdc",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "# 한국 대학교 면접 준비\n\n## 면접 질문 (Interview Question)\n**\"일본에도 좋은 대학이 많은데, 왜 한국에서 공부하고 싶으신가요?\"**\n\n## 모범 답변 (Model Answer)\n저는 컴퓨터 공학을 전공하고 싶은데, 한국은 IT 산업이 매우 발달한 나라입니다. 특히 삼성과 네이버 같은 글로벌 기업들이 있어서 최신 기술을 가까이에서 배울 수 있습니다. 또한 저는 한국 문화에 관심이 많아서 대학 생활을 하면서 언어와 문화를 직접 경험하고 싶습니다. 한국에서 공부하면 전공 지식과 국제적인 감각을 동시에 키울 수 있다고 생각합니다.\n\n## 日本語発音ガイド (Japanese Pronunciation Guide)\nチョヌン コンピュトコンハグル チョンゴンハゴ シップンデ、ハンググン IT サノビ メウ バルダルハン ナラインニダ。トゥキ サムスンガ ネイボ カットゥン グローバル キオプトゥリ イッソソ チェシン キスルル カッカイエソ ベウル ス イッスムニダ。トハン チョヌン ハングン ムナエ クァンシミ マナソ テハク センファルル ハミョンソ オノワ ムナルル チッチョプ キョンホマゴ シップスムニダ。ハングゲソ コンブハミョン チョンゴン チシクァ クッチェチョギン カムガグル トンシエ キウル ス イッタゴ センガカムニダ。\n\n## スピーキング練習のフィードバック (Speaking Practice Feedback)\n**練習のポイント:**\n- 「컴퓨터 공학(コンピュトコンハク)」と「글로벌(グローバル)」は少しゆっくり発音しましょう\n- 「~습니다(スムニダ)」の語尾は丁寧にはっきりと\n- 文章を3つのパートに分けて練習すると良いです:(1)IT産業について (2)韓国文化への関心 (3)学ぶメリット\n- 自信を持って、笑顔で答えることを忘れずに!\n\n頑張ってください! 화이팅! (ファイティン!)",
+      "type": "text"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 114,
+    "output_tokens": 775,
+    "server_tool_use": null,
+    "service_tier": "standard"
+  },
+  "stop_details": null
+}

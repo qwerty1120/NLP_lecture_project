@@ -1,0 +1,30 @@
+{
+  "id": "msg_01Q4BwLjYkbdbA8YgeC1qhmQ",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "# 韓国大学面接練習 / 한국 대학 면접 연습\n\n## 📝 面接質問 (Interview Question)\n\n**한국에서 공부하고 싶은 이유가 무엇입니까?**\n\n(韓国で勉強したい理由は何ですか？)\n\n---\n\n## ✅ 模範解答 (Model Answer)\n\n저는 컴퓨터 공학을 전공하고 싶은 일본 학생입니다. 한국에서 공부하고 싶은 이유는 크게 세 가지입니다.\n\n첫째, 한국은 IT 산업이 매우 발달한 나라입니다. 삼성과 카카오 같은 글로벌 기업들이 있어서 최신 기술을 배울 수 있는 환경이 좋습니다.\n\n둘째, 저는 한국 문화에 관심이 많습니다. K-pop과 한국 드라마를 좋아하면서 한국어를 공부하기 시작했고, 직접 한국에서 생활하며 문화를 경험하고 싶습니다.\n\n셋째, 한국과 일본은 지리적으로 가까워서 양국의 기술 교류에 기여할 수 있다고 생각합니다. 저는 미래에 한일 IT 협력 분야에서 일하고 싶습니다.\n\n이러한 이유로 한국 대학에서 공부하고 싶습니다. 감사합니다.\n\n---\n\n## 🗣️ 日本語発音ガイド (Pronunciation Guide)\n\nチョヌン コンピュト コンハグル チョンゴンハゴ シップン イルボン ハクセンイムニダ。ハングゲソ コンブハゴ シップン イユヌン クゲ セ ガジイムニダ。\n\nチョッチェ、ハンググン アイティ サノビ メウ バルダラン ナライムニダ。サムソングァ カカオ ガトゥン グローバル キオプドゥリ イッソソ チェシン キスルル ベウル ス イッヌン ファンギョンイ チョッスムニダ。\n\nトゥルチェ、チョヌン ハングク ムナヘ クァンシミ マンスムニダ。ケイパプグァ ハングク ドゥラマルル チョアハミョンソ ハングゴルル コンブハギ シジャケッコ、チッチョプ ハングゲソ センファラミョ ムナルル キョンホマゴ シップスムニダ。\n\nセッチェ、ハングックァ イルボヌン チリチョグロ カッカウォソ ヤングゲ キスル キョリュエ キヨハル ス イッタゴ センガカムニダ。チョヌン ミレエ ハニル アイティ ヒョプリョプ プニャエソ イラゴ シップスムニダ。\n\nイロハン イユロ ハングク テハゲソ コンブハゴ シップスムニダ。カムサハムニダ。\n\n---\n\n## 💡 スピーキング練習のフィードバック (Speaking Practice Feedback)\n\n### 良い点 (Good Points):\n- 明確な構成（第一、第二、第三）で答えを整理している\n- 具体",
+      "type": "text"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "role": "assistant",
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 102,
+    "output_tokens": 1024,
+    "server_tool_use": null,
+    "service_tier": "standard"
+  },
+  "stop_details": null
+}

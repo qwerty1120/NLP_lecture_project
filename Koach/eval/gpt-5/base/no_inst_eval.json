@@ -1,0 +1,83 @@
+{
+  "output_file": "/data/hai_lim/Koach/result/base/no_inst_output.txt",
+  "prompt_file": "/data/hai_lim/Koach/prompt/base/no_inst.txt",
+  "automatic_eval": {
+    "format_has_labels": true,
+    "field_completion_rate": 0.25,
+    "missing_fields": [
+      "Question",
+      "Pronunciation",
+      "Feedback"
+    ],
+    "num_chars": 1977,
+    "num_lines": 39,
+    "question_chars": 0,
+    "answer_chars": 1960,
+    "pronunciation_chars": 0,
+    "feedback_chars": 0,
+    "sections": {
+      "Answer": "Why I Want to Study in Korea\n\n## Introduction\nAs a Japanese student with a strong passion for both computer science and Korean culture, I believe studying in Korea offers the perfect environment to achieve my academic and personal goals.\n\n## Academic Excellence in Technology\n\nKorea is a global leader in technology and innovation. Korean universities are renowned for their cutting-edge research in:\n- **Artificial Intelligence and Machine Learning**\n- **Semiconductor technology**\n- **Software engineering and development**\n\nCompanies like Samsung, LG, and Naver demonstrate Korea's technological prowess, and studying here would provide direct access to this innovative ecosystem.\n\n## Cultural Exchange and Language\n\nAs a neighboring country to Japan, Korea shares certain cultural similarities while maintaining its unique identity. I am eager to:\n- **Improve my Korean language skills** through daily immersion\n- **Experience Korean culture firsthand**, including traditions, cuisine, and modern pop culture\n- **Build bridges** between Japanese and Korean communities\n- **Gain a broader Asian perspective** that complements my Japanese background\n\n## Geographic and Economic Advantages\n\nKorea's strategic location makes it ideal for:\n- Easy travel connections to Japan and other Asian countries\n- Access to Asia's rapidly growing tech markets\n- Networking opportunities with international students and professionals\n\n## Career Opportunities\n\nStudying in Korea will enhance my career prospects by:\n- Providing **multilingual capabilities** (Japanese, Korean, English)\n- Offering **international experience** valued by global companies\n- Creating **professional networks** in one of Asia's most dynamic economies\n\n## Conclusion\n\nKorea represents the ideal destination where I can pursue academic excellence in computer science while deepening my understanding of Korean culture, ultimately becoming a bridge between Japan and Korea in the technology sector."
+    }
+  },
+  "judge_eval": {
+    "judge_raw_response": {
+      "id": "chatcmpl-DZDv8xhfpG9WPiRFMJ69hinuD1udw",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\n  \"scores\": {\n    \"question_relevance\": 1,\n    \"answer_naturalness\": 1,\n    \"politeness_fit\": 1,\n    \"pronunciation_readability\": 1,\n    \"feedback_helpfulness\": 1,\n    \"format_quality\": 1,\n    \"overall_usefulness\": 1\n  },\n  \"failure_tags\": [\n    \"missing_field\",\n    \"question_answer_mismatch\",\n    \"overly_long\",\n    \"poor_format\"\n  ],\n  \"summary\": \"The output does not follow the required format: it lacks a Korean interview question, a Korean model answer, a Japanese-script pronunciation guide, and speaking feedback. It is an English essay, overly long, and not suitable for immediate speaking practice. As a result, usefulness and format quality are very low.\"\n}",
+            "refusal": null,
+            "role": "assistant",
+            "annotations": [],
+            "audio": null,
+            "function_call": null,
+            "tool_calls": null
+          }
+        }
+      ],
+      "created": 1777287362,
+      "model": "gpt-5-2025-08-07",
+      "object": "chat.completion",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 755,
+        "prompt_tokens": 681,
+        "total_tokens": 1436,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 576,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      }
+    },
+    "judge_text": "{\n  \"scores\": {\n    \"question_relevance\": 1,\n    \"answer_naturalness\": 1,\n    \"politeness_fit\": 1,\n    \"pronunciation_readability\": 1,\n    \"feedback_helpfulness\": 1,\n    \"format_quality\": 1,\n    \"overall_usefulness\": 1\n  },\n  \"failure_tags\": [\n    \"missing_field\",\n    \"question_answer_mismatch\",\n    \"overly_long\",\n    \"poor_format\"\n  ],\n  \"summary\": \"The output does not follow the required format: it lacks a Korean interview question, a Korean model answer, a Japanese-script pronunciation guide, and speaking feedback. It is an English essay, overly long, and not suitable for immediate speaking practice. As a result, usefulness and format quality are very low.\"\n}",
+    "judge_parsed": {
+      "scores": {
+        "question_relevance": 1,
+        "answer_naturalness": 1,
+        "politeness_fit": 1,
+        "pronunciation_readability": 1,
+        "feedback_helpfulness": 1,
+        "format_quality": 1,
+        "overall_usefulness": 1
+      },
+      "failure_tags": [
+        "missing_field",
+        "question_answer_mismatch",
+        "overly_long",
+        "poor_format"
+      ],
+      "summary": "The output does not follow the required format: it lacks a Korean interview question, a Korean model answer, a Japanese-script pronunciation guide, and speaking feedback. It is an English essay, overly long, and not suitable for immediate speaking practice. As a result, usefulness and format quality are very low."
+    }
+  },
+  "elapsed_sec": 16.5152
+}

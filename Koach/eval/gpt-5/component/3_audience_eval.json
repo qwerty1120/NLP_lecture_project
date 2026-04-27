@@ -1,0 +1,81 @@
+{
+  "output_file": "/data/hai_lim/Koach/result/component/3_audience_output.txt",
+  "prompt_file": "/data/hai_lim/Koach/prompt/component/3_audience.txt",
+  "automatic_eval": {
+    "format_has_labels": false,
+    "field_completion_rate": 0.0,
+    "missing_fields": [
+      "Question",
+      "Answer",
+      "Pronunciation",
+      "Feedback"
+    ],
+    "num_chars": 1107,
+    "num_lines": 43,
+    "question_chars": 0,
+    "answer_chars": 0,
+    "pronunciation_chars": 0,
+    "feedback_chars": 0,
+    "sections": {}
+  },
+  "judge_eval": {
+    "judge_raw_response": {
+      "id": "chatcmpl-DZDVm467HhL1KU48wHk0hyQd6Txfy",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 1,\n    \"format_quality\": 2,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\",\n    \"vague_feedback\",\n    \"poor_format\"\n  ],\n  \"summary\": \"The question is on-topic and the Korean model answer is natural, well-structured, and appropriately polite for an interview. However, the Japanese-script pronunciation guide contains multiple inaccuracies (e.g., 컴퓨터, 산업이, 협력 등) that reduce readability and learning value. The speaking feedback section is truncated and provides almost no actionable guidance. Formatting appears clean but is undermined by the incomplete feedback content.\"\n}",
+            "refusal": null,
+            "role": "assistant",
+            "annotations": [],
+            "audio": null,
+            "function_call": null,
+            "tool_calls": null
+          }
+        }
+      ],
+      "created": 1777285790,
+      "model": "gpt-5-2025-08-07",
+      "object": "chat.completion",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 3272,
+        "prompt_tokens": 1062,
+        "total_tokens": 4334,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3072,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      }
+    },
+    "judge_text": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 1,\n    \"format_quality\": 2,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\",\n    \"vague_feedback\",\n    \"poor_format\"\n  ],\n  \"summary\": \"The question is on-topic and the Korean model answer is natural, well-structured, and appropriately polite for an interview. However, the Japanese-script pronunciation guide contains multiple inaccuracies (e.g., 컴퓨터, 산업이, 협력 등) that reduce readability and learning value. The speaking feedback section is truncated and provides almost no actionable guidance. Formatting appears clean but is undermined by the incomplete feedback content.\"\n}",
+    "judge_parsed": {
+      "scores": {
+        "question_relevance": 5,
+        "answer_naturalness": 5,
+        "politeness_fit": 5,
+        "pronunciation_readability": 2,
+        "feedback_helpfulness": 1,
+        "format_quality": 2,
+        "overall_usefulness": 3
+      },
+      "failure_tags": [
+        "hard_to_read_pronunciation",
+        "vague_feedback",
+        "poor_format"
+      ],
+      "summary": "The question is on-topic and the Korean model answer is natural, well-structured, and appropriately polite for an interview. However, the Japanese-script pronunciation guide contains multiple inaccuracies (e.g., 컴퓨터, 산업이, 협력 등) that reduce readability and learning value. The speaking feedback section is truncated and provides almost no actionable guidance. Formatting appears clean but is undermined by the incomplete feedback content."
+    }
+  },
+  "elapsed_sec": 41.7418
+}

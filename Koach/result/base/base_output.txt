@@ -1,0 +1,42 @@
+# Korean University Interview Practice
+
+## Interview Question (Korean)
+**왜 한국에서 공부하고 싶으신가요?**
+(Why do you want to study in Korea?)
+
+---
+
+## Model Answer (Korean)
+
+저는 한국에서 컴퓨터 공학을 공부하고 싶습니다. 한국은 IT 산업이 매우 발달한 나라이고, 삼성이나 네이버 같은 글로벌 IT 기업들이 있습니다. 
+
+어렸을 때부터 K-POP과 한국 드라마를 좋아했고, 한국 문화에 관심이 많았습니다. 한국어를 공부하면서 한국에서 직접 생활하고 공부하고 싶다는 생각이 강해졌습니다.
+
+또한 한국과 일본은 지리적으로 가깝지만 기술 개발 방식이나 IT 문화가 다릅니다. 한국에서 공부하면서 다양한 관점을 배우고, 미래에 양국 간의 기술 협력에 기여하고 싶습니다.
+
+---
+
+## Pronunciation Guide (Japanese Katakana)
+
+チョヌン ハングゲソ コムピュトゴンハグル コンブハゴ シプスムニダ。ハングン アイティ サノビ メウ バルダラン ナライゴ、サムソンイナ ネイボ カトゥン グローバル アイティ ギオプトゥリ イッスムニダ。
+
+オリョットゥル テブト ケイパプグァ ハングク ドゥラマルル チョアヘッコ、ハングク ムンファエ グァンシミ マナッスムニダ。ハングゴルル コンブハミョンソ ハングゲソ チクチョプ センファルハゴ コンブハゴ シプタヌン センガギ カンヘジョッスムニダ。
+
+トハン ハンググァ イルボヌン チリチョグロ カッカプチマン キスル ゲバル バンシギナ アイティ ムンファガ タルムニダ。ハングゲソ コンブハミョンソ タヤンハン グァンジョムル ベウゴ、ミレエ ヤングク カネ キスル ヒョプリョゲ ギヨハゴ シプスムニダ。
+
+---
+
+## Speaking Practice Feedback
+
+**Good points to include:**
+- Clear motivation (IT industry + cultural interest)
+- Specific examples (Samsung, Naver, K-POP)
+- Future goals (technology cooperation between Korea and Japan)
+
+**Tips for improvement:**
+- Practice natural pauses between sentences
+- Emphasize key words like "컴퓨터 공학" (computer science) and "기술 협력" (technology cooperation)
+- Maintain eye contact and show enthusiasm when mentioning your interests
+- Prepare follow-up answers about specific Korean tech companies or cultural interests
+
+**Recommended practice time:** 15-20 repetitions until smooth delivery

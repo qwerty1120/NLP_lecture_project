@@ -1,0 +1,30 @@
+{
+  "id": "msg_01LUfWBcubd6DMRomcEPFCrD",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "# Korean University Interview Practice\n\n## Interview Question (Korean)\n**왜 한국에서 공부하고 싶으신가요?**\n(Why do you want to study in Korea?)\n\n---\n\n## Model Answer (Korean)\n\n저는 한국에서 컴퓨터 공학을 공부하고 싶습니다. 한국은 IT 산업이 매우 발달한 나라이고, 삼성이나 네이버 같은 글로벌 IT 기업들이 있습니다. \n\n어렸을 때부터 K-POP과 한국 드라마를 좋아했고, 한국 문화에 관심이 많았습니다. 한국어를 공부하면서 한국에서 직접 생활하고 공부하고 싶다는 생각이 강해졌습니다.\n\n또한 한국과 일본은 지리적으로 가깝지만 기술 개발 방식이나 IT 문화가 다릅니다. 한국에서 공부하면서 다양한 관점을 배우고, 미래에 양국 간의 기술 협력에 기여하고 싶습니다.\n\n---\n\n## Pronunciation Guide (Japanese Katakana)\n\nチョヌン ハングゲソ コムピュトゴンハグル コンブハゴ シプスムニダ。ハングン アイティ サノビ メウ バルダラン ナライゴ、サムソンイナ ネイボ カトゥン グローバル アイティ ギオプトゥリ イッスムニダ。\n\nオリョットゥル テブト ケイパプグァ ハングク ドゥラマルル チョアヘッコ、ハングク ムンファエ グァンシミ マナッスムニダ。ハングゴルル コンブハミョンソ ハングゲソ チクチョプ センファルハゴ コンブハゴ シプタヌン センガギ カンヘジョッスムニダ。\n\nトハン ハンググァ イルボヌン チリチョグロ カッカプチマン キスル ゲバル バンシギナ アイティ ムンファガ タルムニダ。ハングゲソ コンブハミョンソ タヤンハン グァンジョムル ベウゴ、ミレエ ヤングク カネ キスル ヒョプリョゲ ギヨハゴ シプスムニダ。\n\n---\n\n## Speaking Practice Feedback\n\n**Good points to include:**\n- Clear motivation (IT industry + cultural interest)\n- Specific examples (Samsung, Naver, K-POP)\n- Future goals (technology cooperation between Korea and Japan)\n\n**Tips for improvement:**\n- Practice natural pauses between sentences\n- Emphasize key words like \"컴퓨터 공학\" (computer science) and \"기술 협력\" (technology cooperation)\n- Maintain eye contact and show enthusiasm when mentioning your interests\n- Prepare follow-up answers about specific Korean tech companies or cultural interests\n\n**Recommended practice time:** 15-20 repetitions until smooth delivery",
+      "type": "text"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 85,
+    "output_tokens": 882,
+    "server_tool_use": null,
+    "service_tier": "standard"
+  },
+  "stop_details": null
+}

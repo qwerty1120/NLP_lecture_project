@@ -1,0 +1,8 @@
+Generate a model answer in Korean for the following interview question.
+
+Topic: Why do you want to study in Korea?
+Applicant background: A Japanese student interested in computer science and Korean culture.
+Interview question: 일본에는 우수한 컴퓨터 공학 프로그램들이 많은데, 특별히 한국 유학을 선택한 이유는 무엇인가요?
+
+Use a polite, clear, and interview-appropriate tone.
+Return only the answer in Korean.

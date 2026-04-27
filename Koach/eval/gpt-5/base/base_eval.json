@@ -1,0 +1,79 @@
+{
+  "output_file": "/data/hai_lim/Koach/result/base/base_output.txt",
+  "prompt_file": null,
+  "automatic_eval": {
+    "format_has_labels": false,
+    "field_completion_rate": 0.0,
+    "missing_fields": [
+      "Question",
+      "Answer",
+      "Pronunciation",
+      "Feedback"
+    ],
+    "num_chars": 1474,
+    "num_lines": 42,
+    "question_chars": 0,
+    "answer_chars": 0,
+    "pronunciation_chars": 0,
+    "feedback_chars": 0,
+    "sections": {}
+  },
+  "judge_eval": {
+    "judge_raw_response": {
+      "id": "chatcmpl-DZDtvzqenf4bPKNdeXdqV2x9cySHj",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 3,\n    \"feedback_helpfulness\": 4,\n    \"format_quality\": 5,\n    \"overall_usefulness\": 4\n  },\n  \"failure_tags\": [\"hard_to_read_pronunciation\"],\n  \"summary\": \"Strong, relevant question and a natural, polite model answer with clear structure. Feedback is practical and specific. The main weakness is the katakana guide: several inaccuracies and inconsistencies (e.g., 산업이, 네이버, 드 vs トゥ, 어렸을, 협력) reduce readability for Japanese learners. Fixing these would raise overall usefulness.\"\n}",
+            "refusal": null,
+            "role": "assistant",
+            "annotations": [],
+            "audio": null,
+            "function_call": null,
+            "tool_calls": null
+          }
+        }
+      ],
+      "created": 1777287287,
+      "model": "gpt-5-2025-08-07",
+      "object": "chat.completion",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 3312,
+        "prompt_tokens": 920,
+        "total_tokens": 4232,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3136,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      }
+    },
+    "judge_text": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 3,\n    \"feedback_helpfulness\": 4,\n    \"format_quality\": 5,\n    \"overall_usefulness\": 4\n  },\n  \"failure_tags\": [\"hard_to_read_pronunciation\"],\n  \"summary\": \"Strong, relevant question and a natural, polite model answer with clear structure. Feedback is practical and specific. The main weakness is the katakana guide: several inaccuracies and inconsistencies (e.g., 산업이, 네이버, 드 vs トゥ, 어렸을, 협력) reduce readability for Japanese learners. Fixing these would raise overall usefulness.\"\n}",
+    "judge_parsed": {
+      "scores": {
+        "question_relevance": 5,
+        "answer_naturalness": 5,
+        "politeness_fit": 5,
+        "pronunciation_readability": 3,
+        "feedback_helpfulness": 4,
+        "format_quality": 5,
+        "overall_usefulness": 4
+      },
+      "failure_tags": [
+        "hard_to_read_pronunciation"
+      ],
+      "summary": "Strong, relevant question and a natural, polite model answer with clear structure. Feedback is practical and specific. The main weakness is the katakana guide: several inaccuracies and inconsistencies (e.g., 산업이, 네이버, 드 vs トゥ, 어렸을, 협력) reduce readability for Japanese learners. Fixing these would raise overall usefulness."
+    }
+  },
+  "elapsed_sec": 74.8062
+}

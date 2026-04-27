@@ -1,0 +1,30 @@
+{
+  "id": "msg_01SX9H7vFBLkaNbMESPyzHDe",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "# Sample Answer: Why I Want to Study in Korea\n\n## Introduction\nAs a Japanese student with a strong passion for both computer science and Korean culture, I believe studying in Korea offers the perfect environment to achieve my academic and personal goals.\n\n## Academic Excellence in Technology\n\nKorea is a global leader in technology and innovation. Korean universities are renowned for their cutting-edge research in:\n- **Artificial Intelligence and Machine Learning**\n- **Semiconductor technology**\n- **Software engineering and development**\n\nCompanies like Samsung, LG, and Naver demonstrate Korea's technological prowess, and studying here would provide direct access to this innovative ecosystem.\n\n## Cultural Exchange and Language\n\nAs a neighboring country to Japan, Korea shares certain cultural similarities while maintaining its unique identity. I am eager to:\n- **Improve my Korean language skills** through daily immersion\n- **Experience Korean culture firsthand**, including traditions, cuisine, and modern pop culture\n- **Build bridges** between Japanese and Korean communities\n- **Gain a broader Asian perspective** that complements my Japanese background\n\n## Geographic and Economic Advantages\n\nKorea's strategic location makes it ideal for:\n- Easy travel connections to Japan and other Asian countries\n- Access to Asia's rapidly growing tech markets\n- Networking opportunities with international students and professionals\n\n## Career Opportunities\n\nStudying in Korea will enhance my career prospects by:\n- Providing **multilingual capabilities** (Japanese, Korean, English)\n- Offering **international experience** valued by global companies\n- Creating **professional networks** in one of Asia's most dynamic economies\n\n## Conclusion\n\nKorea represents the ideal destination where I can pursue academic excellence in computer science while deepening my understanding of Korean culture, ultimately becoming a bridge between Japan and Korea in the technology sector.",
+      "type": "text"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 35,
+    "output_tokens": 374,
+    "server_tool_use": null,
+    "service_tier": "standard"
+  },
+  "stop_details": null
+}

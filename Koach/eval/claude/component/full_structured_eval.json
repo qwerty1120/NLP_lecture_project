@@ -1,0 +1,70 @@
+{
+  "output_file": "/data/hai_lim/Koach/result/component/full_structured_output.txt",
+  "prompt_file": "/data/hai_lim/Koach/prompt/component/full_structured.txt",
+  "automatic_eval": {
+    "format_has_labels": true,
+    "field_completion_rate": 1.0,
+    "missing_fields": [],
+    "num_chars": 704,
+    "num_lines": 11,
+    "question_chars": 18,
+    "answer_chars": 201,
+    "pronunciation_chars": 271,
+    "feedback_chars": 165,
+    "sections": {
+      "Question": "왜 한국에서 공부하고 싶으신가요?",
+      "Answer": "저는 컴퓨터 공학과 한국 문화에 관심이 많아서 한국 유학을 결심했습니다. 특히 한국은 IT 산업이 발달했고, 인공지능과 소프트웨어 분야에서 세계적인 기업들이 많습니다. 한국에서 공부하면 최신 기술을 배우면서 동시에 좋아하는 한국 문화도 직접 경험할 수 있을 것 같습니다. 또한 가까운 나라이기 때문에 졸업 후 한일 양국을 연결하는 IT 전문가가 되고 싶습니다.",
+      "Pronunciation": "チョヌン コンピュトコンハックァ ハングンムナエ クァンシミ マナソ ハングンユハグル キョルシメッスムニダ。トゥキ ハングヌン アイティサノビ パルダレッコ、インゴンジヌングァ ソプトゥウェオブニャエソ セゲジョギン キオpdゥリ マンスムニダ。ハングゲソ ゴンブハミョン チェシンギスルル ベウミョンソ トンシエ チョアハヌン ハングンムナド チクチョp キョンホマル ス イッスル ゴt カッスムニダ。トハン カッカウン ナライギ テムネ チョロpフ ハニル ヤングググル ヨンギョlハヌン アイティチョンムンガガ デゴ シプスムニダ。",
+      "Feedback": "最後の「되고 싶습니다」は特に明確に発音しましょう。「マンスムニダ」「イッスル ゴt カッスムニダ」など、語尾の「~습니다/~ㅂ니다」をはっきり言うと、自信があるように聞こえます。また、「특히(特に)」「또한(また)」のような接続詞の前で少し間を取ると、面接官が理解しやすくなります。笑顔で自分の熱意が伝わるように話してください。"
+    }
+  },
+  "judge_eval": {
+    "judge_raw_response": {
+      "id": "msg_01MNHStJkfvcFWdEfnNHeUfD",
+      "container": null,
+      "content": [
+        {
+          "citations": null,
+          "text": "```json\n{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 4,\n    \"format_quality\": 5,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\"\n  ],\n  \"summary\": \"The question is highly relevant and the answer is natural, well-structured, and appropriately polite for a university interview. The format is correct and complete. However, the pronunciation guide has significant issues with accuracy and readability. Multiple errors exist: 'キオpdゥリ' (should be キオプドゥリ), 'ブニャエソ' (should be ブンヤエソ), 'チクチョp' (contains invalid character 'p'), 'ゴt' (invalid 't'), 'チョロpフ' (混合 and invalid), 'ヨンギョlハヌン' (invalid 'l'). These errors make it difficult for a Japanese student to use the pronunciation guide effectively. The feedback is helpful with concrete tips about pausing and pronunciation, though it could be slightly more specific. Overall usefulness is moderate due to the pronunciation issues, which are critical for the intended purpose.\"\n}\n```",
+          "type": "text"
+        }
+      ],
+      "model": "claude-sonnet-4-5-20250929",
+      "role": "assistant",
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "type": "message",
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "not_available",
+        "input_tokens": 1214,
+        "output_tokens": 338,
+        "server_tool_use": null,
+        "service_tier": "standard"
+      },
+      "stop_details": null
+    },
+    "judge_text": "```json\n{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 4,\n    \"format_quality\": 5,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\"\n  ],\n  \"summary\": \"The question is highly relevant and the answer is natural, well-structured, and appropriately polite for a university interview. The format is correct and complete. However, the pronunciation guide has significant issues with accuracy and readability. Multiple errors exist: 'キオpdゥリ' (should be キオプドゥリ), 'ブニャエソ' (should be ブンヤエソ), 'チクチョp' (contains invalid character 'p'), 'ゴt' (invalid 't'), 'チョロpフ' (混合 and invalid), 'ヨンギョlハヌン' (invalid 'l'). These errors make it difficult for a Japanese student to use the pronunciation guide effectively. The feedback is helpful with concrete tips about pausing and pronunciation, though it could be slightly more specific. Overall usefulness is moderate due to the pronunciation issues, which are critical for the intended purpose.\"\n}\n```",
+    "judge_parsed": {
+      "scores": {
+        "question_relevance": 5,
+        "answer_naturalness": 5,
+        "politeness_fit": 5,
+        "pronunciation_readability": 2,
+        "feedback_helpfulness": 4,
+        "format_quality": 5,
+        "overall_usefulness": 3
+      },
+      "failure_tags": [
+        "hard_to_read_pronunciation"
+      ],
+      "summary": "The question is highly relevant and the answer is natural, well-structured, and appropriately polite for a university interview. The format is correct and complete. However, the pronunciation guide has significant issues with accuracy and readability. Multiple errors exist: 'キオpdゥリ' (should be キオプドゥリ), 'ブニャエソ' (should be ブンヤエソ), 'チクチョp' (contains invalid character 'p'), 'ゴt' (invalid 't'), 'チョロpフ' (混合 and invalid), 'ヨンギョlハヌン' (invalid 'l'). These errors make it difficult for a Japanese student to use the pronunciation guide effectively. The feedback is helpful with concrete tips about pausing and pronunciation, though it could be slightly more specific. Overall usefulness is moderate due to the pronunciation issues, which are critical for the intended purpose."
+    }
+  },
+  "elapsed_sec": 7.7886
+}

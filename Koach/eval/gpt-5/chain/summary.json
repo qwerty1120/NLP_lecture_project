@@ -1,0 +1,16 @@
+{
+  "num_files": 1,
+  "mean_field_completion_rate": 0.75,
+  "mean_elapsed_sec": 84.1315,
+  "mean_question_relevance": 5.0,
+  "mean_answer_naturalness": 5.0,
+  "mean_politeness_fit": 5.0,
+  "mean_pronunciation_readability": 2.0,
+  "mean_feedback_helpfulness": 5.0,
+  "mean_format_quality": 4.0,
+  "mean_overall_usefulness": 3.0,
+  "failure_tag_counts": {
+    "hard_to_read_pronunciation": 1,
+    "overly_long": 1
+  }
+}

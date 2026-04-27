@@ -1,0 +1,79 @@
+{
+  "output_file": "/data/hai_lim/Koach/result/component/1_persona_output.txt",
+  "prompt_file": "/data/hai_lim/Koach/prompt/component/1_persona.txt",
+  "automatic_eval": {
+    "format_has_labels": false,
+    "field_completion_rate": 0.0,
+    "missing_fields": [
+      "Question",
+      "Answer",
+      "Pronunciation",
+      "Feedback"
+    ],
+    "num_chars": 1088,
+    "num_lines": 23,
+    "question_chars": 0,
+    "answer_chars": 0,
+    "pronunciation_chars": 0,
+    "feedback_chars": 0,
+    "sections": {}
+  },
+  "judge_eval": {
+    "judge_raw_response": {
+      "id": "chatcmpl-DZDUkSCjpx2hBMm2CnmAZFdaQGtMF",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 3,\n    \"format_quality\": 5,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\"\n  ],\n  \"summary\": \"Strong, relevant question and a natural, appropriately polite model answer. Formatting is clear and all required sections are present. However, the Japanese pronunciation guide contains notable inaccuracies and mismatches with the Korean text (e.g., 또한 rendered as ヨハン, 마지막으로 as マジマゲ, 생활하며 as センガカミョ, ネイバー as ネイボ, and some syllable omissions like 프로그램이). Feedback is brief and somewhat basic; adding concrete pronunciation tips (liaison, double consonants, long vowels, stress) and correcting the katakana would significantly improve usefulness.\"\n}",
+            "refusal": null,
+            "role": "assistant",
+            "annotations": [],
+            "audio": null,
+            "function_call": null,
+            "tool_calls": null
+          }
+        }
+      ],
+      "created": 1777285726,
+      "model": "gpt-5-2025-08-07",
+      "object": "chat.completion",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 2721,
+        "prompt_tokens": 1073,
+        "total_tokens": 3794,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2496,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      }
+    },
+    "judge_text": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 5,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 3,\n    \"format_quality\": 5,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\"\n  ],\n  \"summary\": \"Strong, relevant question and a natural, appropriately polite model answer. Formatting is clear and all required sections are present. However, the Japanese pronunciation guide contains notable inaccuracies and mismatches with the Korean text (e.g., 또한 rendered as ヨハン, 마지막으로 as マジマゲ, 생활하며 as センガカミョ, ネイバー as ネイボ, and some syllable omissions like 프로그램이). Feedback is brief and somewhat basic; adding concrete pronunciation tips (liaison, double consonants, long vowels, stress) and correcting the katakana would significantly improve usefulness.\"\n}",
+    "judge_parsed": {
+      "scores": {
+        "question_relevance": 5,
+        "answer_naturalness": 5,
+        "politeness_fit": 5,
+        "pronunciation_readability": 2,
+        "feedback_helpfulness": 3,
+        "format_quality": 5,
+        "overall_usefulness": 3
+      },
+      "failure_tags": [
+        "hard_to_read_pronunciation"
+      ],
+      "summary": "Strong, relevant question and a natural, appropriately polite model answer. Formatting is clear and all required sections are present. However, the Japanese pronunciation guide contains notable inaccuracies and mismatches with the Korean text (e.g., 또한 rendered as ヨハン, 마지막으로 as マジマゲ, 생활하며 as センガカミョ, ネイバー as ネイボ, and some syllable omissions like 프로그램이). Feedback is brief and somewhat basic; adding concrete pronunciation tips (liaison, double consonants, long vowels, stress) and correcting the katakana would significantly improve usefulness."
+    }
+  },
+  "elapsed_sec": 35.836
+}

@@ -1,0 +1,17 @@
+Generate a Korean university interview practice response for the following input.
+
+Topic: Why do you want to study in Korea?
+Applicant background: A Japanese student interested in computer science and Korean culture.
+
+Include:
+- one interview question in Korean
+- one model answer in Korean
+- one Japanese-script pronunciation guide for the Korean answer
+- one short feedback for speaking practice
+
+Return the result in the following format:
+
+Question:
+Answer:
+Pronunciation:
+Feedback:

@@ -1,0 +1,30 @@
+{
+  "id": "msg_013VDSBHB2rrTt3NaaKkXaQC",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "# 韓国大学面接練習\n\n## 면접 질문 (Interview Question)\n**\"왜 한국에서 공부하고 싶으신가요?\"**\n(Why do you want to study in Korea?)\n\n---\n\n## 모범 답변 (Model Answer)\n\n저는 컴퓨터 공학을 전공하고 싶은데, 한국은 IT 강국으로 세계적으로 유명합니다. 특히 삼성과 네이버 같은 글로벌 기업들이 한국에 있어서, 최신 기술을 배우고 실무 경험을 쌓기에 최적의 환경이라고 생각합니다.\n\n또한 저는 한국 문화에 관심이 많습니다. K-pop과 드라마를 통해 한국어를 공부하기 시작했고, 지금은 한국의 역동적인 문화 속에서 직접 생활하며 배우고 싶습니다.\n\n한국과 일본은 이웃 나라로서 앞으로 더 많은 협력이 필요합니다. 한국에서 공부한 경험을 바탕으로 양국 간의 기술 교류와 문화 교류에 기여하고 싶습니다.\n\n---\n\n## 日本語発音ガイド (Japanese Pronunciation Guide)\n\nチョヌン コンピュトゴンハグル チョンゴンハゴ シップンデ、ハンググン IT カングッグロ セゲチョグロ ユミョンハムニダ。トゥキ サムソングァ ネイボ カットゥン グローバル キオプドゥリ ハングゲ イッソソ、チェシン キスルル ベウゴ シルム キョンホムル ッサキエ チェチョゲ ファンギョンイラゴ センガッカムニダ。\n\nヨハン チョヌン ハングン ムナエ クァンシミ マンスムニダ。K-pop グァ ドゥラマルル トンヘ ハングゴルル コンブハギ シジャッケッコ、チグムン ハングゲ ヨックトンチョギン ムナ ソゲソ チッkチョプ センファルハミョ ベウゴ シップスムニダ。\n\nハングッグァ イルボヌン イウン ナララソ アップロ ト マヌン ヒョンニョギ ピリョハムニダ。ハングゲソ コンブハン キョンホムル バタングロ ヤングック カネ キスル キョリュグァ ムナ キョリュエ キヨハゴ シップスムニダ。\n\n---\n\n## スピーキング練習のフィードバック (Speaking Practice Feedback)\n\n**発音のポイント:**\n- 「공부(コンブ)」：「プ」は唇を閉じて発音\n- 「최적(チェチョク)」：「チェ」を明確に\n- 「기여하고(キヨハゴ)」：「ヨ」をしっかり発音\n\n**話し方のコツ:**\n- ゆっくりと自信を持って話しましょう\n- 各文の最後(~니다/~습니다)を丁寧にはっきりと\n- 面接官の目を見て、誠実な態度で答えましょう\n- 適度な間を取りながら、3",
+      "type": "text"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "role": "assistant",
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 118,
+    "output_tokens": 1024,
+    "server_tool_use": null,
+    "service_tier": "standard"
+  },
+  "stop_details": null
+}

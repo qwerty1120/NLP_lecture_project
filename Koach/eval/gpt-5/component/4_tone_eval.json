@@ -1,0 +1,81 @@
+{
+  "output_file": "/data/hai_lim/Koach/result/component/4_tone_output.txt",
+  "prompt_file": "/data/hai_lim/Koach/prompt/component/4_tone.txt",
+  "automatic_eval": {
+    "format_has_labels": false,
+    "field_completion_rate": 0.0,
+    "missing_fields": [
+      "Question",
+      "Answer",
+      "Pronunciation",
+      "Feedback"
+    ],
+    "num_chars": 1150,
+    "num_lines": 37,
+    "question_chars": 0,
+    "answer_chars": 0,
+    "pronunciation_chars": 0,
+    "feedback_chars": 0,
+    "sections": {}
+  },
+  "judge_eval": {
+    "judge_raw_response": {
+      "id": "chatcmpl-DZDWREVkUuTLZpxeCy7P5KexoVp0V",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 4,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 1,\n    \"format_quality\": 2,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\",\n    \"vague_feedback\",\n    \"poor_format\"\n  ],\n  \"summary\": \"The question is highly relevant and the Korean answer is clear, polite, and appropriately concise. However, the Japanese pronunciation guide contains multiple inaccuracies and inconsistencies, and the feedback section is truncated and vague, hurting format quality and usefulness.\"\n}",
+            "refusal": null,
+            "role": "assistant",
+            "annotations": [],
+            "audio": null,
+            "function_call": null,
+            "tool_calls": null
+          }
+        }
+      ],
+      "created": 1777285831,
+      "model": "gpt-5-2025-08-07",
+      "object": "chat.completion",
+      "service_tier": "default",
+      "system_fingerprint": null,
+      "usage": {
+        "completion_tokens": 3554,
+        "prompt_tokens": 1078,
+        "total_tokens": 4632,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3392,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      }
+    },
+    "judge_text": "{\n  \"scores\": {\n    \"question_relevance\": 5,\n    \"answer_naturalness\": 4,\n    \"politeness_fit\": 5,\n    \"pronunciation_readability\": 2,\n    \"feedback_helpfulness\": 1,\n    \"format_quality\": 2,\n    \"overall_usefulness\": 3\n  },\n  \"failure_tags\": [\n    \"hard_to_read_pronunciation\",\n    \"vague_feedback\",\n    \"poor_format\"\n  ],\n  \"summary\": \"The question is highly relevant and the Korean answer is clear, polite, and appropriately concise. However, the Japanese pronunciation guide contains multiple inaccuracies and inconsistencies, and the feedback section is truncated and vague, hurting format quality and usefulness.\"\n}",
+    "judge_parsed": {
+      "scores": {
+        "question_relevance": 5,
+        "answer_naturalness": 4,
+        "politeness_fit": 5,
+        "pronunciation_readability": 2,
+        "feedback_helpfulness": 1,
+        "format_quality": 2,
+        "overall_usefulness": 3
+      },
+      "failure_tags": [
+        "hard_to_read_pronunciation",
+        "vague_feedback",
+        "poor_format"
+      ],
+      "summary": "The question is highly relevant and the Korean answer is clear, polite, and appropriately concise. However, the Japanese pronunciation guide contains multiple inaccuracies and inconsistencies, and the feedback section is truncated and vague, hurting format quality and usefulness."
+    }
+  },
+  "elapsed_sec": 38.0122
+}

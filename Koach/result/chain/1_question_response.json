@@ -1,0 +1,30 @@
+{
+  "id": "msg_01TvSetNbLwkS7a57ifKBj2Q",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "일본에는 우수한 컴퓨터 공학 프로그램들이 많은데, 특별히 한국 유학을 선택한 이유는 무엇인가요?",
+      "type": "text"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "not_available",
+    "input_tokens": 52,
+    "output_tokens": 61,
+    "server_tool_use": null,
+    "service_tier": "standard"
+  },
+  "stop_details": null
+}
